@@ -1,0 +1,9 @@
+[package]
+name = "jmin-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["Filip Kowalski"]
+license = "MIT"
+description = "Order-preserving JSON minifier CLI."
+
+[dependencies]
